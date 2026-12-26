@@ -1,0 +1,6 @@
+Proses,Nama Proses,Level Saat Ini,Status,Level Target,Gap,Prioritas
+APO13,Managed Security,2,Managed,4,2,Tinggi
+MEA03,Managed Compliance With External Requirements,1,Performed,3,2,Tinggi
+DSS05,Managed Security Services,2,Managed,3,1,Sedang
+EDM05,Managed Stakeholder Engagement,2,Managed,3,1,Sedang
+BAI09,Managed Assets,3,Established,3,0,Tercapai
